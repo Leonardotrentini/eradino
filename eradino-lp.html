@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eradino — Moda Canelada Premium</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '7919094408149331');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=7919094408149331&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    background: #0e0e0c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Sans', sans-serif;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .noise {
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .glow {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(180,154,100,0.08) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .hero {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    max-width: 700px;
+    width: 100%;
+    animation: fadeUp 0.9s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #b49a64;
+    margin-bottom: 1.5rem;
+    animation: fadeUp 0.9s 0.1s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    line-height: 1.1;
+    color: #f5f0e8;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.25rem;
+    animation: fadeUp 0.9s 0.18s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: #b49a64;
+  }
+
+  .sub {
+    font-size: clamp(1rem, 2.5vw, 1.15rem);
+    font-weight: 300;
+    color: rgba(245,240,232,0.55);
+    line-height: 1.65;
+    max-width: 480px;
+    margin: 0 auto 2.5rem;
+    animation: fadeUp 0.9s 0.26s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  .cta-wrap {
+    animation: fadeUp 0.9s 0.36s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  .cta {
+    display: inline-block;
+    background: #b49a64;
+    color: #0e0e0c;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 1rem 2.8rem;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.15s;
+    cursor: pointer;
+    border: none;
+  }
+
+  .cta:hover {
+    background: #c9af78;
+    transform: translateY(-2px);
+  }
+
+  .cta:active {
+    transform: translateY(0);
+  }
+
+  .proof {
+    margin-top: 2.8rem;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(245,240,232,0.3);
+    letter-spacing: 0.05em;
+    animation: fadeUp 0.9s 0.44s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  .proof span {
+    color: rgba(180,154,100,0.7);
+  }
+
+  .divider {
+    display: inline-block;
+    margin: 0 10px;
+    opacity: 0.3;
+  }
+</style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="glow"></div>
+
+  <section class="hero">
+    <p class="eyebrow">Feito no Brasil por brasileiros</p>
+
+    <h1>Tecido canelado que<br><em>não decepciona</em></h1>
+
+    <p class="sub">Atacado e varejo direto da fábrica — peças premium com caimento perfeito, enviadas para todo o Brasil no mesmo dia.</p>
+
+    <div class="cta-wrap">
+      <a class="cta" href="https://wa.me/5519997957209?text=Ol%C3%A1%2C%20quero%20comprar%20no%20atacado!" target="_blank" rel="noopener">Comprar agora</a>
+    </div>
+
+    <p class="proof">
+      <span>+120 mil peças entregues</span>
+      <span class="divider">·</span>
+      <span>60 mil clientes</span>
+      <span class="divider">·</span>
+      Pedidos até 14h30 saem hoje
+    </p>
+  </section>
+</body>
+</html>
